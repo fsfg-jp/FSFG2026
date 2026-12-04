@@ -77,7 +77,7 @@
 <thead><tr><th class="time">時刻</th><th class="who">講演者・所属</th><th class="title">講演タイトル</th></tr></thead>
 <tbody>
 <tr class="session"><td colspan="3">Hub–Filament Systems</td></tr>
-<tr class="talk invited"><td class="time">9:30</td><td class="who"><span class="speaker">Yoshito Shimajiri（島尻芳人）</span><span class="badge-invited">招待講演</span><span class="affil">Kyushu Kyoritsu University</span></td><td class="title"><span class="tbd">タイトル未定</span></td></tr>
+<tr class="talk invited"><td class="time">9:30</td><td class="who"><span class="speaker">Yoshito Shimajiri（島尻芳人）</span><span class="badge-invited">招待講演</span><span class="affil">Kyushu Kyoritsu University</span></td><td class="title">Gas Accretion and Star Formation in Filamentary Molecular Clouds</td></tr>
 <tr class="talk"><td class="time">10:15</td><td class="who"><span class="speaker">Shingo Nozaki（野﨑信吾）</span><span class="affil">Kyushu University</span></td><td class="title">A Shock-Driven Origin of Radially Aligned Filaments in Hub–Filament Systems</td></tr>
 <tr class="break"><td class="time">10:35–10:50</td><td colspan="2">休憩</td></tr>
 <tr class="session"><td colspan="3">From the Intergalactic Medium to Low-Metallicity Star Formation</td></tr>
