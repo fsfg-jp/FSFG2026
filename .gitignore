@@ -1,3 +1,6 @@
 site/
 .DS_Store
 __pycache__/
+
+# 講演者から受け取った元ファイル（Keynote など）。公開しない
+/slides_src/
